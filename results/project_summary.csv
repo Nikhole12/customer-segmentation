@@ -1,0 +1,7 @@
+Item,Value
+Source rows,9994
+Unique customers,793
+Unique orders,5009
+RFM variables,"Recency, Frequency, Monetary"
+Transformation,log1p followed by StandardScaler
+Selected final model,"K-Means, 3 clusters"

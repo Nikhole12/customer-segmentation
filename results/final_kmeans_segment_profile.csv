@@ -1,0 +1,4 @@
+Segment,Customers,Customer_Percent,Average_Recency_Days,Average_Frequency_Orders,Average_Monetary_Sales,Revenue_Percent
+High-Value Loyal Customers,290,36.57,27.21,7.77,3652.58,46.11
+Low-Value Inactive Customers,191,24.09,264.9,3.47,768.79,6.39
+High-Value At-Risk Customers,312,39.34,188.21,6.71,3497.16,47.5

@@ -1,0 +1,5 @@
+Model,Selected Solution,Silhouette,Davies_Bouldin,Calinski_Harabasz,BIC,Noise_Percent
+K-Means,3 clusters,0.255,1.226,399.255,,0
+Agglomerative,2 clusters,0.444,0.882,290.478,,0
+DBSCAN,"eps=1.00, min_samples=5",0.405,,,,1.261
+Gaussian Mixture Model,2 components,,,,6232.045,

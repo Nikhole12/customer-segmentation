@@ -1,0 +1,27 @@
+# Raw datasets and local data
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+
+# Python/Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep curated project result tables
+!results/
+!results/*.csv
